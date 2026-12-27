@@ -18,8 +18,8 @@
    still only ever see/type a username.
    ============================================================ */
 
-const SUPABASE_URL = 'https://arbkoywsslprhfzmdrid.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_tPvge6pUUKwo-7hRplCsOg_ogjy7WGI';
+const SUPABASE_URL = 'https://jwjubbmruidmckjwygsm.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_Qf_9ymPFDQ2dL8gIkLHw_g_2LO-Ayjo';
 const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 function hashColor(str) {
